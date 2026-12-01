@@ -1,6 +1,6 @@
 {
   "name": "@arki/icons",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Icon sets for ARKI apps — Iconify, Phosphor, Simple Icons and flag packs behind one React entry point.",
   "license": "MIT",
   "repository": {
@@ -143,7 +143,7 @@
     "unplugin-icons": "^24.0.0"
   },
   "peerDependencies": {
-    "react": "^19.3.0",
+    "react": "^19.3.1",
     "vite": "^7 || ^8"
   },
   "peerDependenciesMeta": {
